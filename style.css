@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0f19;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #21dc88;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #9ca3af;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.calculator {
+    background: #171d2b;
+    padding: 25px;
+    border-radius: 18px;
+    max-width: 400px;
+    margin: 20px auto 40px;
+    border: 1px solid #30384b;
+}
+
+.calculator h2,
+.tools h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.display {
+    background: #080c14;
+    padding: 25px;
+    text-align: right;
+    font-size: 35px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: #a78bfa;
+    overflow: hidden;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 18px 5px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background: #252e40;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #39445c;
+}
+
+.special {
+    background: #4b315d;
+}
+
+.operator {
+    background: #493b80;
+}
+
+.equal {
+    background: #8b5cf6;
+}
+
+.tools {
+    margin: 40px 0;
+}
+
+.tool-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.tool-card {
+    background: #171d2b;
+    padding: 25px 10px;
+    border: 1px solid #30384b;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.tool-card h3 {
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+footer {
+    text-align: center;
+    color: #9ca3af;
+    padding: 25px;
+}
+
+@media (max-width: 450px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
+.gst-calculator {
+    background: #171d2b;
+    border: 1px solid #30384b;
+    border-radius: 18px;
+    padding: 25px;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.gst-calculator h2 {
+    color: #a78bfa;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.gst-calculator > p {
+    color: #9ca3af;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.gst-calculator label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #d1d5db;
+}
+
+.gst-calculator input,
+.gst-calculator select {
+    width: 100%;
+    padding: 13px;
+    border-radius: 9px;
+    border: 1px solid #39445c;
+    background: #080c14;
+    color: white;
+    font-size: 16px;
+}
+
+.gst-button {
+    width: 100%;
+    margin-top: 20px;
+    background: #8b5cf6;
+    font-weight: bold;
+}
+
+.gst-result {
+    background: #080c14;
+    border-radius: 12px;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+.gst-result p {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #d1d5db;
+    margin: 12px 0;
+}
+
+.gst-result h3 {
+    color: #a78bfa;
+    margin-top: 18px;
+    font-size: 20px;
+}
+
+.gst-result h3 span {
+    display: block;
+    margin-top: 8px;
+    font-size: 28px;
+}
+
+.gst-result #gst-message {
+    display: block;
+    color: #9ca3af;
+    font-size: 13px;
+}
